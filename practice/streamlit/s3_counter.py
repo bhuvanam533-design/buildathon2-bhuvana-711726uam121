@@ -23,3 +23,20 @@ if col2.button("Reset"):
     st.session_state.count = 0
 
 st.metric("Count", st.session_state.count)
+@app.route("/")
+def home():
+    return "<h1>Home</h1><p>Welcome!</p><a href='/about'>About me</a>"
+
+
+@app.route("/about")
+def about():
+    return "<h1>About</h1><p>I am learning Flask.</p><a href='/'>Home</a>"
+@app.route("/")
+def home():
+    return "<h1>Home</h1><p>Welcome!</p><a href='/about'>About me</a>"
+
+
+@app.route("/about")
+def about():
+    return "<h1>About</h1><p>I am learning Flask.</p><a href='/'>Home</a>"
+    
